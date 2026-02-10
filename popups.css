@@ -1,0 +1,93 @@
+/* =====================
+   VIRUS POPUPS
+===================== */
+
+.virus-popups {
+  position: absolute;
+  inset: 0;
+  pointer-events: none; /* allows clicking desktop under */
+  z-index: 1000;
+}
+
+/* Base popup */
+.virus-popup {
+  position: absolute;
+  width: 340px;
+
+  background: #ffe6f2;
+  border: 3px solid #ff77aa;
+  box-shadow: 6px 6px 0 #cc5588;
+
+  font-size: 0.9rem;
+
+  display: none; /* hidden by default */
+  pointer-events: auto;
+
+  animation: popupSpawn 0.2s ease, popupShake 0.2s ease;
+}
+
+/* Header (XP style) */
+.popup-header {
+  background: linear-gradient(#ff99cc, #ff77aa);
+  padding: 0.3rem 0.4rem;
+  border-bottom: 2px solid #cc5588;
+  color: #772a4b;
+}
+
+/* Body */
+.popup-body {
+  padding: 0.6rem;
+  text-align: center;
+}
+
+.popup-body button {
+  margin-top: 0.5rem;
+  padding: 4px 8px;
+  background: #ff77aa;
+  border: 2px solid #cc5588;
+  font-family: inherit;
+  box-shadow: 2px 2px 0 #cc5588;
+  cursor: pointer;
+}
+
+.popup-body button:active {
+  transform: translate(2px,2px);
+  box-shadow: none;
+}
+
+
+/* =====================
+   POSITIONS (NOT OVERLAPPING)
+===================== */
+
+.popup-1 { top: 10%; left: 8%; }
+.popup-2 { top: 30%; left: 40%; }
+.popup-3 { top: 45%; left: 12%; }
+.popup-4 { top: 60%; left: 55%; }
+.popup-5 { top: 15%; right: 10%; }
+.popup-6 { bottom: 15%; left: 30%; }
+
+
+/* =====================
+   SPAWN ANIMATION
+===================== */
+
+@keyframes popupSpawn {
+  from {
+    transform: scale(0.4);
+    opacity: 1;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes popupShake {
+  0% { transform: translate(-8px, 8px); }
+  20% { transform: translate(8px, -8px); }
+  40% { transform: translate(-4px, 4px); }
+  60% { transform: translate(4px, -4px); }
+  80% { transform: translate(-2px, 2px); }
+  100% { transform: translate(0,0); }
+}

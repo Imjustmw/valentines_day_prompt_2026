@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Computer ♡</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="popups.css">
+</head>
+<body>
+  <!-- NOISE FILTER -->
+  <div class="noise-filter"></div>
+  
+   <!-- DESKTOP -->
+  <div class="desktop">
+    <img class="wallpaper" src="assets/images/bg3.jpg" alt="Wallpaper" />
+
+   <!-- APP ICONS -->
+    <div class="icon" data-app="docs">
+        <img src="assets/icons/Folder1.png" alt="My Documents" />
+        <span>My Documents</span>
+    </div>
+
+    <div class="icon" data-app="photos">
+        <img src="assets/icons/Camera.png" alt="Photos" />
+        <span>Photos</span>
+    </div>
+
+    <div class="icon" data-app="games">
+        <img src="assets/icons/Games.png" alt="Games" />
+        <span>Games</span>
+    </div>
+
+    <div class="icon" data-app="mail">
+        <div class="icon-img-wrapper">
+            <img src="assets/icons/Mail1.png" alt="Mail" />
+            <div class="notif-badge">1</div>
+        </div>
+        <span>Mail</span>
+    </div>
+
+    <!-- WINDOW: MAIL -->
+    <div class="window" id="window-mail" hidden>
+      <div class="window-header">
+        <span>Inbox - Message</span>
+        <div class="window-controls">
+          <button class="minimize">_</button>
+          <button class="close">✕</button>
+        </div>
+      </div>
+
+      <div class="window-body mail-body">
+
+        <!-- INBOX VIEW -->
+        <div class="mail-inbox" id="mailInbox">
+          <div class="mail-item" id="openMessage">
+            <strong>Jonathan</strong> – New Message (1)
+          </div>
+        </div>
+
+        <!-- MESSAGE VIEW -->
+        <div class="mail-message" id="mailMessage" hidden>
+          <div class="envelope-stage">
+            <img
+              id="envelopeImg"
+              src="assets/icons/Mail1.png"
+              alt="Envelope"
+              class="envelope"
+            />
+          </div>
+        </div>
+
+        <!-- CARD VIEW -->
+        <div class="card-stage" id="cardStage" hidden>
+          <div class="card">
+            <p class="card-text">
+              Would you be my Valentine?
+            </p>
+
+            <div class="card-actions">
+              <button class="yes-btn">Yes :)</button>
+              <button class="no-btn">No :(</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- You’ll clone this pattern for Photos, Games, Docs -->
+
+
+    <!-- VIRUS POPUPS CONTAINER -->
+    <div id="virusPopups" class="virus-popups">
+
+      <div class="virus-popup popup-1">
+        <div class="popup-header">⚠ SYSTEM WARNING</div>
+        <div class="popup-body">
+          <p>Love.exe has encountered an error.</p>
+          <button>OK</button>
+        </div>
+      </div>
+
+      <div class="virus-popup popup-2">
+        <div class="popup-header">ERROR</div>
+        <div class="popup-body">
+          <p>Heart firewall disabled.</p>
+          <button>Retry</button>
+        </div>
+      </div>
+
+      <div class="virus-popup popup-3">
+        <div class="popup-header">ALERT</div>
+        <div class="popup-body">
+          <p>Romance protocol missing.</p>
+          <button>Install</button>
+        </div>
+      </div>
+
+      <div class="virus-popup popup-4">
+        <div class="popup-header">CRITICAL</div>
+        <div class="popup-body">
+          <p>Happiness.dll not found.</p>
+          <button>Ignore</button>
+        </div>
+      </div>
+
+      <div class="virus-popup popup-5">
+        <div class="popup-header">SYSTEM MESSAGE</div>
+        <div class="popup-body">
+          <p>Are you sure about that choice?</p>
+          <button>Reconsider</button>
+        </div>
+      </div>
+
+      <div class="virus-popup popup-6">
+        <div class="popup-header">FATAL ERROR</div>
+        <div class="popup-body">
+          <p>Valentine request rejected.</p>
+          <button>Undo</button>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- TASKBAR -->
+  <div class="taskbar">
+    <button class="start-btn">♡ Start</button>
+    <div class="taskbar-apps"></div>
+    <div class="clock" id="systemClock"></div>
+  </div>
+
+  <!-- START MENU -->
+  <div class="start-menu" id="startMenu" hidden>
+    <div class="start-menu-header">
+      <span>My Computer ♡</span>
+    </div>
+
+    <div class="start-menu-list">
+      <div class="start-item" data-app="docs">
+        <img src="assets/icons/Folder1.png" alt="" />
+        <span>My Documents</span>
+      </div>
+
+      <div class="start-item" data-app="photos">
+        <img src="assets/icons/Camera.png" alt="" />
+        <span>Photos</span>
+      </div>
+
+      <div class="start-item" data-app="games">
+        <img src="assets/icons/Games.png" alt="" />
+        <span>Games</span>
+      </div>
+
+      <div class="start-item" data-app="mail">
+        <img src="assets/icons/Mail1.png" alt="" />
+        <span>Mail</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- BLUE SCREEN -->
+  <div id="blueScreen" class="blue-screen" hidden>
+
+    <div class="bsod-content">
+      <p>A problem has been detected and Windows has been shut down to prevent damage.</p>
+
+      <p>
+        VALENTINE_REJECTION_EXCEPTION
+      </p>
+
+      <p>
+        Collecting error data... 0%
+      </p>
+
+      <div class="reboot-text" hidden>
+        Restarting system...
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- CELEBRATION OVERLAY -->
+  <div id="celebrationOverlay" hidden>
+
+    <div class="celebration-content">
+
+      <h1 class="love-text">I LOVE YOU</h1>
+
+      <img
+        class="love-gif"
+        src="https://media.tenor.com/76BaX0eo304AAAAi/kitty-kitty-heart.gif"
+        alt="celebration"
+      />
+
+      <canvas id="confettiCanvas"></canvas>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

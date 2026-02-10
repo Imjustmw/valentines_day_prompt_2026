@@ -1,0 +1,16 @@
+<svg
+  xmlns='http://www.w3.org/2000/svg'
+  width='300' height='300'>
+
+  <filter id='noise'>
+    <feTurbulence
+      type='fractalNoise'
+      baseFrequency='0.8'
+      numOctaves='4'
+      stitchTiles='stitch'/>
+  </filter>
+
+  <!-- Transparent background -->
+  <rect width='300' height='300' fill='transparent'/>
+  <rect width='300' height='300' filter='url(#noise)' opacity='1'/>
+</svg>
